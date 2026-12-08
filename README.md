@@ -14,7 +14,7 @@
 
 ## 💫 About me
 
-- 🔭 Building a **C# ERP** and its ecosystem: **.NET microservices**, **Next.js/React** web apps and **Flutter** mobile apps
+- 🔭 Maintaining a **C# desktop ERP** and building its successor: a **web ERP** with **.NET microservices**, **Next.js/React** and **Flutter** mobile apps
 - 🧾 Experienced with Brazilian fiscal & payment integrations: **NF-e, CT-e, MDF-e, NFS-e, Pix and bank slips (boletos)**
 - 🏗️ Into **CQRS, event sourcing, messaging (RabbitMQ/MassTransit)** and **GitOps on Kubernetes**
 - 📈 Care about observability: **OpenTelemetry, Prometheus, Grafana, Loki and Tempo**
